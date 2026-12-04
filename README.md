@@ -22,16 +22,16 @@
 <!-- STARS:START -->
 | 项目 | 简介 | 语言 | Stars |
 | --- | --- | --- | --- |
-| [atuizz/posewear](https://github.com/atuizz/posewear) | 12 个视觉参考图库与浏览器无限画布 AI 创作台（5,700+ 素材、中英提示词、多图对比、ComfyUI & MCP）· Visual reference library & infinite-canvas AI studio in the browser | JavaScript | ⭐ 2473 |
-| [Daniel-King-8/CoreOps](https://github.com/Daniel-King-8/CoreOps) | - | Rust | ⭐ 224 |
-| [goodseafly/how-to-make-work-pay](https://github.com/goodseafly/how-to-make-work-pay) | 教你把工资、加班费和没休完的年假一分不少地要回来，社保断了怎么接、工伤生育怎么办；被针对、被调岗、被裁时知道怎么走、怎么不留尾巴。576 条建议，每条写明花掉什么、换回什么、证据有多硬，来源只引官方文件原文和研究文献。 | HTML | ⭐ 1493 |
-| [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) | The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. | JavaScript | ⭐ 9572 |
-| [thesysdev/open-intelligent-ui](https://github.com/thesysdev/open-intelligent-ui) | An open-source take on ChatGPT's Intelligent UI: answers stream as interactive UI (maps, photos, charts, drawings and working tools). Built with OpenUI. | TypeScript | ⭐ 1094 |
-| [thesysdev/openui](https://github.com/thesysdev/openui) | The Open Standard for Generative UI | TypeScript | ⭐ 16211 |
-| [LofiSu/OfferHunter](https://github.com/LofiSu/OfferHunter) | Open-source STAR resume skill for AI jobs. Use with Claude, ChatGPT, Codex, Grok, and other agents. Bilingual examples, real JD references, and HTML/LaTeX templates. 中文 AI 求职简历。 | TeX | ⭐ 166 |
-| [elevenlabs/ui](https://github.com/elevenlabs/ui) | ElevenLabs UI is a component library and custom registry built on top of shadcn/ui to help you build multimodal agents faster. | TypeScript | ⭐ 2493 |
-| [wzc520pyfm/gen-ai-pose-image](https://github.com/wzc520pyfm/gen-ai-pose-image) | 澜姿：从姿势线稿和衣装集给社区鲸鱼娘大肥鱼模特出图，调整姿势加变装，也可装进 DeepSeek Harness。Lanpose generates images of the community whale-girl Dafeiyu from pose sketches and costumes, and installs into DeepSeek Harness. | JavaScript | ⭐ 1066 |
-| [BuilderIO/agent-native](https://github.com/BuilderIO/agent-native) | A framework for building agentic apps | TypeScript | ⭐ 7825 |
+| [lewislulu/html-ppt-skill](https://github.com/lewislulu/html-ppt-skill) | HTML PPT Studio — AgentSkill with 24 themes, 31 layouts, 20+ animations for building professional HTML presentations | HTML | ⭐ 9313 |
+| [FlashML-org/FreeVideo](https://github.com/FlashML-org/FreeVideo) | Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware. | Python | ⭐ 5785 |
+| [simplexai-labs/linger](https://github.com/simplexai-labs/linger) | Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own. | TypeScript | ⭐ 6012 |
+| [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | The only downloader you need. 下载器的集大成者。 | Python | ⭐ 24278 |
+| [android/skills](https://github.com/android/skills) | - | Kotlin | ⭐ 10852 |
+| [lixiaoxiao9888-create/manju-laoli-skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | 🎬 漫剧老李 · AIGC 短剧/漫剧全流程 Skill（V8.2.0-SLIM）｜1 总控 + 10 子技能 · 四层纵深：五道锁 + I 画风锁 → 剧本 → 资产 → 文武三轨分镜 → 七段式投喂 → C1~C41 质检。53 份规则库 · 场景五宫格 · 站位方案 C+/C++ · 三大打戏引擎 · Seedance 2.5/2.0 · 素材形态 M0/M1/M2（不持有图）。测试版，二次修改整合开源内容。 | Python | ⭐ 3610 |
+| [paipiange/nvzhuang](https://github.com/paipiange/nvzhuang) | 1407 张 AI 女装参考图集与虚拟试穿网站，支持中英检索、OpenAI Images / Gemini / 豆包及自定义 Base URL、API Key、模型。https://github.com/paipiange/nvzhuang | Go | ⭐ 3174 |
+| [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) | 中文版 AI 姿势参考图库 · 1439 组 / 2878 张图片 / 完整汉化 · 零依赖静态画廊 | TypeScript | ⭐ 10104 |
+| [xuchonglang/investing-for-beginners](https://github.com/xuchonglang/investing-for-beginners) | 美股、期权与加密货币知识框架 | - | ⭐ 5742 |
+| [atuizz/posewear](https://github.com/atuizz/posewear) | 12 个视觉参考图库与浏览器无限画布 AI 创作台（5,700+ 素材、中英提示词、多图对比、ComfyUI & MCP）· Visual reference library & infinite-canvas AI studio in the browser | JavaScript | ⭐ 2516 |
 <!-- STARS:END -->
 
 ## 🔄 最近更新的仓库
@@ -39,9 +39,9 @@
 <!-- REPOS:START -->
 | 仓库 | 简介 | 语言 | 最近更新 |
 | --- | --- | --- | --- |
+| [UnknownObject777.github.io](https://github.com/UnknownObject777/UnknownObject777.github.io) | - | HTML | 2026-12-02 |
+| [UnknownObject777](https://github.com/UnknownObject777/UnknownObject777) | - | Python | 2026-12-02 |
 | [agy-commander](https://github.com/UnknownObject777/agy-commander) | Use Antigravity as the commander to delegate work to Claude Code and Codex. | - | 2026-12-02 |
-| [UnknownObject777.github.io](https://github.com/UnknownObject777/UnknownObject777.github.io) | - | HTML | 2026-12-01 |
-| [UnknownObject777](https://github.com/UnknownObject777/UnknownObject777) | - | Python | 2026-12-01 |
 | [ai-intern-coding-assessment-cuichenhao](https://github.com/UnknownObject777/ai-intern-coding-assessment-cuichenhao) | - | - | 2026-11-18 |
 | [academic-visual-library](https://github.com/UnknownObject777/academic-visual-library) | Multimodal-first academic figures for Codex: reference-led drawing, editable neural modules, draw.io/PPT templates and SVG assets. Inspired by academic-figure-skills. | Python | 2026-10-24 |
 | [chenhao-skills](https://github.com/UnknownObject777/chenhao-skills) | - | HTML | 2026-10-24 |
