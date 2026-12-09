@@ -22,16 +22,16 @@
 <!-- STARS:START -->
 | 项目 | 简介 | 语言 | Stars |
 | --- | --- | --- | --- |
-| [ibelick/skills](https://github.com/ibelick/skills) | Making things with agents. | Markdown | ⭐ 2668 |
-| [bug0inc/qa-agent](https://github.com/bug0inc/qa-agent) | The open-source Playwright library for AI browser regression testing with intelligent caching, auto-healing, and multi-model verification. | TypeScript | ⭐ 1350 |
-| [lewislulu/html-ppt-skill](https://github.com/lewislulu/html-ppt-skill) | HTML PPT Studio — AgentSkill with 24 themes, 31 layouts, 20+ animations for building professional HTML presentations | HTML | ⭐ 9374 |
-| [FlashML-org/FreeVideo](https://github.com/FlashML-org/FreeVideo) | Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware. | Python | ⭐ 6074 |
-| [simplexai-labs/linger](https://github.com/simplexai-labs/linger) | Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own. | TypeScript | ⭐ 6393 |
-| [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | The only downloader you need. 下载器的集大成者。 | Python | ⭐ 25154 |
-| [android/skills](https://github.com/android/skills) | - | Kotlin | ⭐ 10924 |
-| [lixiaoxiao9888-create/manju-laoli-skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | 🎬 漫剧老李 · AIGC 短剧/漫剧全流程 Skill（V8.2.0-SLIM）｜1 总控 + 10 子技能 · 四层纵深：五道锁 + I 画风锁 → 剧本 → 资产 → 文武三轨分镜 → 七段式投喂 → C1~C41 质检。53 份规则库 · 场景五宫格 · 站位方案 C+/C++ · 三大打戏引擎 · Seedance 2.5/2.0 · 素材形态 M0/M1/M2（不持有图）。测试版，二次修改整合开源内容。 | Python | ⭐ 3719 |
-| [paipiange/nvzhuang](https://github.com/paipiange/nvzhuang) | 1407 张 AI 女装参考图集与虚拟试穿网站，支持中英检索、OpenAI Images / Gemini / 豆包及自定义 Base URL、API Key、模型。https://github.com/paipiange/nvzhuang | Go | ⭐ 3209 |
-| [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) | 中文版 AI 姿势参考图库 · 1439 组 / 2878 张图片 / 完整汉化 · 零依赖静态画廊 | TypeScript | ⭐ 10315 |
+| [ibelick/skills](https://github.com/ibelick/skills) | Making things with agents. | Markdown | ⭐ 2849 |
+| [bug0inc/qa-agent](https://github.com/bug0inc/qa-agent) | The open-source Playwright library for AI browser regression testing with intelligent caching, auto-healing, and multi-model verification. | TypeScript | ⭐ 1349 |
+| [lewislulu/html-ppt-skill](https://github.com/lewislulu/html-ppt-skill) | HTML PPT Studio — AgentSkill with 24 themes, 31 layouts, 20+ animations for building professional HTML presentations | HTML | ⭐ 9392 |
+| [FlashML-org/FreeVideo](https://github.com/FlashML-org/FreeVideo) | Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware. | Python | ⭐ 6130 |
+| [simplexai-labs/linger](https://github.com/simplexai-labs/linger) | Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own. | TypeScript | ⭐ 6448 |
+| [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | The only downloader you need. 下载器的集大成者。 | Python | ⭐ 25245 |
+| [android/skills](https://github.com/android/skills) | - | Kotlin | ⭐ 10943 |
+| [lixiaoxiao9888-create/manju-laoli-skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | 🎬 漫剧老李 · AIGC 短剧/漫剧全流程 Skill（V8.2.0-SLIM）｜1 总控 + 10 子技能 · 四层纵深：五道锁 + I 画风锁 → 剧本 → 资产 → 文武三轨分镜 → 七段式投喂 → C1~C41 质检。53 份规则库 · 场景五宫格 · 站位方案 C+/C++ · 三大打戏引擎 · Seedance 2.5/2.0 · 素材形态 M0/M1/M2（不持有图）。测试版，二次修改整合开源内容。 | Python | ⭐ 3751 |
+| [paipiange/nvzhuang](https://github.com/paipiange/nvzhuang) | 1407 张 AI 女装参考图集与虚拟试穿网站，支持中英检索、OpenAI Images / Gemini / 豆包及自定义 Base URL、API Key、模型。https://github.com/paipiange/nvzhuang | Go | ⭐ 3218 |
+| [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) | 中文版 AI 姿势参考图库 · 1439 组 / 2878 张图片 / 完整汉化 · 零依赖静态画廊 | TypeScript | ⭐ 10355 |
 <!-- STARS:END -->
 
 ## 🔄 最近更新的仓库
@@ -39,8 +39,8 @@
 <!-- REPOS:START -->
 | 仓库 | 简介 | 语言 | 最近更新 |
 | --- | --- | --- | --- |
-| [UnknownObject777.github.io](https://github.com/UnknownObject777/UnknownObject777.github.io) | - | HTML | 2026-12-07 |
-| [UnknownObject777](https://github.com/UnknownObject777/UnknownObject777) | - | Python | 2026-12-07 |
+| [UnknownObject777.github.io](https://github.com/UnknownObject777/UnknownObject777.github.io) | - | HTML | 2026-12-08 |
+| [UnknownObject777](https://github.com/UnknownObject777/UnknownObject777) | - | Python | 2026-12-08 |
 | [agy-commander](https://github.com/UnknownObject777/agy-commander) | Use Antigravity as the commander to delegate work to Claude Code and Codex. | - | 2026-12-02 |
 | [ai-intern-coding-assessment-cuichenhao](https://github.com/UnknownObject777/ai-intern-coding-assessment-cuichenhao) | - | - | 2026-11-18 |
 | [academic-visual-library](https://github.com/UnknownObject777/academic-visual-library) | Multimodal-first academic figures for Codex: reference-led drawing, editable neural modules, draw.io/PPT templates and SVG assets. Inspired by academic-figure-skills. | Python | 2026-10-24 |
