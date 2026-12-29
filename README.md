@@ -22,16 +22,16 @@
 <!-- STARS:START -->
 | 项目 | 简介 | 语言 | Stars |
 | --- | --- | --- | --- |
-| [ibelick/skills](https://github.com/ibelick/skills) | Making things with agents. | JavaScript | ⭐ 3861 |
-| [bug0inc/qa-agent](https://github.com/bug0inc/qa-agent) | The open-source Playwright library for AI browser regression testing with intelligent caching, auto-healing, and multi-model verification. | TypeScript | ⭐ 1362 |
-| [lewislulu/html-ppt-skill](https://github.com/lewislulu/html-ppt-skill) | HTML PPT Studio — AgentSkill with 24 themes, 31 layouts, 20+ animations for building professional HTML presentations | HTML | ⭐ 9554 |
-| [FlashML-org/FreeVideo](https://github.com/FlashML-org/FreeVideo) | Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware. | Python | ⭐ 6731 |
-| [simplexai-labs/linger](https://github.com/simplexai-labs/linger) | Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own. | TypeScript | ⭐ 7321 |
-| [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | The only downloader you need. 下载器的集大成者。 | Python | ⭐ 26482 |
-| [android/skills](https://github.com/android/skills) | - | Kotlin | ⭐ 11199 |
-| [lixiaoxiao9888-create/manju-laoli-skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | 漫剧老李 AIGC 短剧全流程工业化 Skill V9.0.0｜动态精简指令编译（≤6000 字零分支）× 9 条烧钱 P0 硬门禁 × Seedance 2.6 / 2.5 / 2.0 全通跑 × 制片级迷你工作台（Range 点播 / 一键高光 / 剪映字幕轨）｜1 总控 + 10 子技能 · 55 份规则库 · 机检 C1~C41 · 11 项总检全绿 | Python | ⭐ 4231 |
-| [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) | Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย) | TypeScript | ⭐ 12262 |
-| [xuchonglang/investing-for-beginners](https://github.com/xuchonglang/investing-for-beginners) | 美股、期权与加密货币知识框架 | - | ⭐ 6011 |
+| [ibelick/skills](https://github.com/ibelick/skills) | Making things with agents. | JavaScript | ⭐ 3879 |
+| [bug0inc/qa-agent](https://github.com/bug0inc/qa-agent) | The open-source Playwright library for AI browser regression testing with intelligent caching, auto-healing, and multi-model verification. | TypeScript | ⭐ 1363 |
+| [lewislulu/html-ppt-skill](https://github.com/lewislulu/html-ppt-skill) | HTML PPT Studio — AgentSkill with 24 themes, 31 layouts, 20+ animations for building professional HTML presentations | HTML | ⭐ 9565 |
+| [FlashML-org/FreeVideo](https://github.com/FlashML-org/FreeVideo) | Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware. | Python | ⭐ 6756 |
+| [simplexai-labs/linger](https://github.com/simplexai-labs/linger) | Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own. | TypeScript | ⭐ 7405 |
+| [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | The only downloader you need. 下载器的集大成者。 | Python | ⭐ 26534 |
+| [android/skills](https://github.com/android/skills) | - | Kotlin | ⭐ 11215 |
+| [lixiaoxiao9888-create/manju-laoli-skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | 漫剧老李 AIGC 短剧全流程工业化 Skill V9.0.0｜动态精简指令编译（≤6000 字零分支）× 9 条烧钱 P0 硬门禁 × Seedance 2.6 / 2.5 / 2.0 全通跑 × 制片级迷你工作台（Range 点播 / 一键高光 / 剪映字幕轨）｜1 总控 + 10 子技能 · 55 份规则库 · 机检 C1~C41 · 11 项总检全绿 | Python | ⭐ 4245 |
+| [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) | Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย) | TypeScript | ⭐ 12843 |
+| [xuchonglang/investing-for-beginners](https://github.com/xuchonglang/investing-for-beginners) | 美股、期权与加密货币知识框架 | - | ⭐ 6015 |
 <!-- STARS:END -->
 
 ## 🔄 最近更新的仓库
@@ -39,12 +39,12 @@
 <!-- REPOS:START -->
 | 仓库 | 简介 | 语言 | 最近更新 |
 | --- | --- | --- | --- |
-| [UnknownObject777.github.io](https://github.com/UnknownObject777/UnknownObject777.github.io) | - | HTML | 2026-12-27 |
-| [UnknownObject777](https://github.com/UnknownObject777/UnknownObject777) | - | Python | 2026-12-27 |
+| [paperless-ai](https://github.com/UnknownObject777/paperless-ai) | The next-gen AI DMS & Paperless-ngx companion. Auto-titles, tags, and files documents, rescues bad scans with local PaddleOCR (CPU/GPU), and lets you chat with your entire archive with cited sources. Supports OpenAI, Claude, Azure, Ollama (100% local), and OpenAI-compatible APIs. | - | 2026-12-28 |
+| [UnknownObject777.github.io](https://github.com/UnknownObject777/UnknownObject777.github.io) | - | HTML | 2026-12-28 |
+| [UnknownObject777](https://github.com/UnknownObject777/UnknownObject777) | - | Python | 2026-12-28 |
 | [FinRobot](https://github.com/UnknownObject777/FinRobot) | FinRobot: An Open-Source AI Agent Platform for Financial Applications using Large Language Models | - | 2026-12-26 |
 | [WrenAI](https://github.com/UnknownObject777/WrenAI) | GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context layer that turns natural-language questions into trusted dashboards, charts, and SQL across 20+ data sources, such as BigQuery, Snowflake, PostgreSQL, ClickHouse, Amazon Redshift, Databricks and more. | - | 2026-12-26 |
 | [OpenBB](https://github.com/UnknownObject777/OpenBB) | Open Data Platform for analysts, quants and AI agents. | - | 2026-12-25 |
-| [paperless-ai](https://github.com/UnknownObject777/paperless-ai) | The next-gen AI DMS & Paperless-ngx companion. Auto-titles, tags, and files documents, rescues bad scans with local PaddleOCR (CPU/GPU), and lets you chat with your entire archive with cited sources. Supports OpenAI, Claude, Azure, Ollama (100% local), and OpenAI-compatible APIs. | - | 2026-12-23 |
 | [FinRL](https://github.com/UnknownObject777/FinRL) | FinRL®:  Financial Reinforcement Learning. 🔥 | - | 2026-12-15 |
 | [chenhao-skills](https://github.com/UnknownObject777/chenhao-skills) | - | HTML | 2026-12-11 |
 <!-- REPOS:END -->
