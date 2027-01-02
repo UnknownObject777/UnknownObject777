@@ -22,16 +22,16 @@
 <!-- STARS:START -->
 | 项目 | 简介 | 语言 | Stars |
 | --- | --- | --- | --- |
-| [ibelick/skills](https://github.com/ibelick/skills) | Making things with agents. | JavaScript | ⭐ 3935 |
+| [ibelick/skills](https://github.com/ibelick/skills) | Making things with agents. | JavaScript | ⭐ 3945 |
 | [bug0inc/qa-agent](https://github.com/bug0inc/qa-agent) | The open-source Playwright library for AI browser regression testing with intelligent caching, auto-healing, and multi-model verification. | TypeScript | ⭐ 1364 |
-| [lewislulu/html-ppt-skill](https://github.com/lewislulu/html-ppt-skill) | HTML PPT Studio — AgentSkill with 24 themes, 31 layouts, 20+ animations for building professional HTML presentations | HTML | ⭐ 9591 |
-| [FlashML-org/FreeVideo](https://github.com/FlashML-org/FreeVideo) | Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware. | Python | ⭐ 6832 |
-| [simplexai-labs/linger](https://github.com/simplexai-labs/linger) | Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own. | TypeScript | ⭐ 7605 |
-| [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | The only downloader you need. 下载器的集大成者。 | Python | ⭐ 26748 |
-| [android/skills](https://github.com/android/skills) | - | Kotlin | ⭐ 11249 |
-| [lixiaoxiao9888-create/manju-laoli-skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | 漫剧老李 AIGC 短剧全流程工业化 Skill V9.5.25｜动态精简指令编译 × 9 条烧钱 P0 硬门禁 × Seedance 2.6/2.5/2.0 全通跑 × 制片级迷你工作台（3D 白模预检 / Range 点播 / 一键高光 / 剪映字幕轨）｜2.0 防翻车四铁律 C20p~C20s · 55 份规则库 · 机检 C1~C41 · 11 项总检全绿 | Python | ⭐ 4299 |
-| [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) | Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย) | TypeScript | ⭐ 13809 |
-| [xuchonglang/investing-for-beginners](https://github.com/xuchonglang/investing-for-beginners) | 美股、期权与加密货币知识框架 | - | ⭐ 6031 |
+| [lewislulu/html-ppt-skill](https://github.com/lewislulu/html-ppt-skill) | HTML PPT Studio — AgentSkill with 24 themes, 31 layouts, 20+ animations for building professional HTML presentations | HTML | ⭐ 9594 |
+| [FlashML-org/FreeVideo](https://github.com/FlashML-org/FreeVideo) | Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware. | Python | ⭐ 6864 |
+| [simplexai-labs/linger](https://github.com/simplexai-labs/linger) | Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own. | TypeScript | ⭐ 7681 |
+| [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | The only downloader you need. 下载器的集大成者。 | Python | ⭐ 26909 |
+| [android/skills](https://github.com/android/skills) | - | Kotlin | ⭐ 11257 |
+| [lixiaoxiao9888-create/manju-laoli-skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | 漫剧老李 AIGC 短剧全流程工业化 Skill V9.5.25｜动态精简指令编译 × 9 条烧钱 P0 硬门禁 × Seedance 2.6/2.5/2.0 全通跑 × 制片级迷你工作台（3D 白模预检 / Range 点播 / 一键高光 / 剪映字幕轨）｜2.0 防翻车四铁律 C20p~C20s · 55 份规则库 · 机检 C1~C41 · 11 项总检全绿 | Python | ⭐ 4310 |
+| [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) | Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย) | TypeScript | ⭐ 14055 |
+| [xuchonglang/investing-for-beginners](https://github.com/xuchonglang/investing-for-beginners) | 美股、期权与加密货币知识框架 | - | ⭐ 6033 |
 <!-- STARS:END -->
 
 ## 🔄 最近更新的仓库
@@ -40,8 +40,8 @@
 | 仓库 | 简介 | 语言 | 最近更新 |
 | --- | --- | --- | --- |
 | [UnknownObject777.github.io](https://github.com/UnknownObject777/UnknownObject777.github.io) | - | HTML | 2027-01-01 |
+| [UnknownObject777](https://github.com/UnknownObject777/UnknownObject777) | - | Python | 2027-01-01 |
 | [gstack-ui-qa](https://github.com/UnknownObject777/gstack-ui-qa) | Isolated headless browser UI QA harness on gstack browse with DOM/i18n probes, annotated screenshots, A/B telemetry, and multi-agent roadmap. | JavaScript | 2027-01-01 |
-| [UnknownObject777](https://github.com/UnknownObject777/UnknownObject777) | - | Python | 2026-12-31 |
 | [open-design](https://github.com/UnknownObject777/open-design) | 🎨 Best DeepSeek Harness Design Plugin. The open-source Claude Design alternative. 🖥️ Local-first desktop app. 🖼️ Your coding agent becomes the design engine: prototypes, landing pages, dashboards, slides, images & video — real files, HTML/PDF/PPTX/MP4 export. 🤖 Claude Code / Codex / Cursor / DeepSeek Harness / OpenCode & 20+ CLIs via BYOK. | - | 2026-12-31 |
 | [deer-flow](https://github.com/UnknownObject777/deer-flow) | An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours. | - | 2026-12-31 |
 | [WeKnora](https://github.com/UnknownObject777/WeKnora) | Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki. | - | 2026-12-31 |
